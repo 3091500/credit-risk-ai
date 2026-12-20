@@ -1,0 +1,23 @@
+{
+    "model_name": "XGBoost Credit Risk Model",
+    "model_version": "1.0",
+    "features": [
+        "person_income",
+        "person_emp_length",
+        "loan_intent",
+        "loan_amnt",
+        "loan_percent_income",
+        "cb_person_default_on_file",
+        "cb_person_cred_hist_length"
+    ],
+    "target": "loan_status",
+    "default_class": 1,
+    "classification_threshold": 0.3,
+    "threshold_selection": "Best F1 among five candidate thresholds using training OOF predictions",
+    "python_packages": {
+        "scikit-learn": "1.6.1",
+        "xgboost": "3.4.1",
+        "pandas": "2.2.3",
+        "joblib": "1.6.0"
+    }
+}
